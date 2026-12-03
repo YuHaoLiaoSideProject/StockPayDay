@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "source": "TWSE",
   "records": [
     {
@@ -105,11 +105,6 @@
     {
       "code": "0052",
       "name": "富邦科技",
-      "market": "TWSE"
-    },
-    {
-      "code": "0053",
-      "name": "元大科技市值",
       "market": "TWSE"
     },
     {
@@ -3125,11 +3120,6 @@
     {
       "code": "2430",
       "name": "燦坤",
-      "market": "TWSE"
-    },
-    {
-      "code": "2431",
-      "name": "聯昌",
       "market": "TWSE"
     },
     {
