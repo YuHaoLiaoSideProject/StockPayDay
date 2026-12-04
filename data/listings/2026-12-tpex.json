@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-04",
   "source": "TPEx",
   "records": [
     {
@@ -5243,16 +5243,6 @@
       "market": "TPEx"
     },
     {
-      "code": "72873U",
-      "name": "威剛國票5C售02",
-      "market": "TPEx"
-    },
-    {
-      "code": "72874U",
-      "name": "威剛群益5C售02",
-      "market": "TPEx"
-    },
-    {
       "code": "72880U",
       "name": "良維國票5C售02",
       "market": "TPEx"
@@ -5305,11 +5295,6 @@
     {
       "code": "72918U",
       "name": "威剛永豐61售03",
-      "market": "TPEx"
-    },
-    {
-      "code": "72919U",
-      "name": "順達台新5C售01",
       "market": "TPEx"
     },
     {
@@ -5923,11 +5908,6 @@
       "market": "TPEx"
     },
     {
-      "code": "73049U",
-      "name": "振曜群益66售01",
-      "market": "TPEx"
-    },
-    {
       "code": "73050U",
       "name": "群聯永豐63售04",
       "market": "TPEx"
@@ -5960,11 +5940,6 @@
     {
       "code": "73056U",
       "name": "沛亨國票68售01",
-      "market": "TPEx"
-    },
-    {
-      "code": "73057U",
-      "name": "宜鼎元大62售02",
       "market": "TPEx"
     },
     {
@@ -6300,11 +6275,6 @@
     {
       "code": "73127U",
       "name": "穩懋國票64售01",
-      "market": "TPEx"
-    },
-    {
-      "code": "73128U",
-      "name": "青雲群益66售01",
       "market": "TPEx"
     },
     {
