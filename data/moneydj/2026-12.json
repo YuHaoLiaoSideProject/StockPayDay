@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "source": "moneydj",
   "records": [
     {
@@ -1634,6 +1634,19 @@
       "reserve_dividend": 0.0,
       "cash_dividend": 11.28,
       "pay_date": "2027-01-21",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2026-12-23",
+      "type": "息"
+    },
+    {
+      "code": "6123",
+      "name": "上奇",
+      "earnings_dividend": 1.0,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 1.0,
+      "pay_date": "2027-01-22",
       "earnings_stock": 0.0,
       "reserve_stock": 0.0,
       "stock_dividend": 0.0,
