@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "source": "moneydj",
   "records": [
     {
@@ -1615,6 +1615,19 @@
       "type": "息"
     },
     {
+      "code": "2474",
+      "name": "可成",
+      "earnings_dividend": 3.32143557,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 3.32143557,
+      "pay_date": "2027-01-20",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2026-12-23",
+      "type": "息"
+    },
+    {
       "code": "2753",
       "name": "八方雲集",
       "earnings_dividend": 4.95238093,
@@ -1654,11 +1667,24 @@
       "type": "息"
     },
     {
+      "code": "6737",
+      "name": "秀育",
+      "earnings_dividend": 0.5,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.5,
+      "pay_date": "2027-01-20",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2026-12-23",
+      "type": "息"
+    },
+    {
       "code": "6629",
       "name": "泰金-KY",
-      "earnings_dividend": 4.8,
+      "earnings_dividend": 4.79945863,
       "reserve_dividend": 0.0,
-      "cash_dividend": 4.8,
+      "cash_dividend": 4.79945863,
       "pay_date": "2027-02-01",
       "earnings_stock": 0.0,
       "reserve_stock": 0.0,

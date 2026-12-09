@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "source": "TPEx",
   "records": [
     {
@@ -5240,11 +5240,6 @@
     {
       "code": "72871U",
       "name": "群聯群益61售02",
-      "market": "TPEx"
-    },
-    {
-      "code": "72880U",
-      "name": "良維國票5C售02",
       "market": "TPEx"
     },
     {

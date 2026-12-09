@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "source": "TWSE",
   "records": [
     {
@@ -90,6 +90,16 @@
     {
       "code": "00420A",
       "name": "主動野村亞洲科技",
+      "market": "TWSE"
+    },
+    {
+      "code": "00421A",
+      "name": "主動摩根日本鑫收",
+      "market": "TWSE"
+    },
+    {
+      "code": "00422A",
+      "name": "主動摩根歐洲鑫收",
       "market": "TWSE"
     },
     {
