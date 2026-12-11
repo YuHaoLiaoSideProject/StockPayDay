@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-11",
   "source": "TWSE",
   "records": [
     {
@@ -100,6 +100,16 @@
     {
       "code": "00422A",
       "name": "主動摩根歐洲鑫收",
+      "market": "TWSE"
+    },
+    {
+      "code": "00423A",
+      "name": "主動聯博全球高息",
+      "market": "TWSE"
+    },
+    {
+      "code": "00425A",
+      "name": "主動聯博未來龍頭",
       "market": "TWSE"
     },
     {
@@ -1145,6 +1155,11 @@
     {
       "code": "00982T",
       "name": "平衡兆豐台美動能",
+      "market": "TWSE"
+    },
+    {
+      "code": "009830",
+      "name": "中信金屬及礦業",
       "market": "TWSE"
     },
     {
@@ -5348,11 +5363,6 @@
       "market": "TWSE"
     },
     {
-      "code": "6108",
-      "name": "競國",
-      "market": "TWSE"
-    },
-    {
       "code": "6112",
       "name": "邁達特",
       "market": "TWSE"
@@ -5395,11 +5405,6 @@
     {
       "code": "6139",
       "name": "亞翔",
-      "market": "TWSE"
-    },
-    {
-      "code": "6141",
-      "name": "柏承",
       "market": "TWSE"
     },
     {

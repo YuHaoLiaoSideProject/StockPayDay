@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-11",
   "source": "moneydj",
   "records": [
     {
@@ -1729,6 +1729,32 @@
       "reserve_stock": 0.0,
       "stock_dividend": 0.0,
       "ex_date": "2026-12-30",
+      "type": "息"
+    },
+    {
+      "code": "7631",
+      "name": "聚賢研發-創",
+      "earnings_dividend": 1.98655216,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 1.98655216,
+      "pay_date": "2027-01-29",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2026-12-30",
+      "type": "息"
+    },
+    {
+      "code": "6763",
+      "name": "綠界科技*",
+      "earnings_dividend": 0.8,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.8,
+      "pay_date": "2027-01-26",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2026-12-31",
       "type": "息"
     }
   ]
