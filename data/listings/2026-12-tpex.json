@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "source": "TPEx",
   "records": [
     {
@@ -5123,16 +5123,6 @@
       "market": "TPEx"
     },
     {
-      "code": "72610U",
-      "name": "富喬國票5C售02",
-      "market": "TPEx"
-    },
-    {
-      "code": "72614U",
-      "name": "富喬中信5C售02",
-      "market": "TPEx"
-    },
-    {
       "code": "72622U",
       "name": "精測群益62售02",
       "market": "TPEx"
@@ -5223,11 +5213,6 @@
       "market": "TPEx"
     },
     {
-      "code": "72855U",
-      "name": "信驊富邦5C售02",
-      "market": "TPEx"
-    },
-    {
       "code": "72867U",
       "name": "旺矽富邦61售01",
       "market": "TPEx"
@@ -5290,11 +5275,6 @@
     {
       "code": "72918U",
       "name": "威剛永豐61售03",
-      "market": "TPEx"
-    },
-    {
-      "code": "72923U",
-      "name": "宜鼎台新5C售05",
       "market": "TPEx"
     },
     {
