@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-15",
   "source": "moneydj",
   "records": [
     {
@@ -1084,9 +1084,9 @@
     {
       "code": "00981A",
       "name": "主動統一台股增長",
-      "earnings_dividend": 0.47,
+      "earnings_dividend": 0.16,
       "reserve_dividend": 0.0,
-      "cash_dividend": 0.47,
+      "cash_dividend": 0.16,
       "pay_date": "2027-01-11",
       "earnings_stock": 0.0,
       "reserve_stock": 0.0,
