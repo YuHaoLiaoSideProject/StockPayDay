@@ -3,6 +3,19 @@
   "source": "moneydj",
   "records": [
     {
+      "code": "00406A",
+      "name": "主動中信台灣收益",
+      "earnings_dividend": 0.138,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.138,
+      "pay_date": "2027-01-28",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-04",
+      "type": "息"
+    },
+    {
       "code": "2454",
       "name": "聯發科",
       "earnings_dividend": 24.5,
