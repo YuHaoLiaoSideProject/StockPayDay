@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "source": "TPEx",
   "records": [
     {
@@ -545,6 +545,11 @@
     {
       "code": "00992B",
       "name": "街口優息非投債",
+      "market": "TPEx"
+    },
+    {
+      "code": "00993B",
+      "name": "匯理A級公司債",
       "market": "TPEx"
     },
     {
@@ -5275,16 +5280,6 @@
     {
       "code": "72918U",
       "name": "威剛永豐61售03",
-      "market": "TPEx"
-    },
-    {
-      "code": "72925U",
-      "name": "台半凱基5C售03",
-      "market": "TPEx"
-    },
-    {
-      "code": "72926U",
-      "name": "臺慶科凱基5C售03",
       "market": "TPEx"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "source": "moneydj",
   "records": [
     {
@@ -1032,9 +1032,9 @@
     {
       "code": "009803",
       "name": "玉山市值動能50",
-      "earnings_dividend": 0.48,
+      "earnings_dividend": 0.19,
       "reserve_dividend": 0.0,
-      "cash_dividend": 0.48,
+      "cash_dividend": 0.19,
       "pay_date": "2027-01-08",
       "earnings_stock": 0.0,
       "reserve_stock": 0.0,
