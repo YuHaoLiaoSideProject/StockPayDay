@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "source": "TWSE",
   "records": [
     {
@@ -6500,6 +6500,11 @@
     {
       "code": "8046",
       "name": "南電",
+      "market": "TWSE"
+    },
+    {
+      "code": "8058",
+      "name": "耐特",
       "market": "TWSE"
     },
     {

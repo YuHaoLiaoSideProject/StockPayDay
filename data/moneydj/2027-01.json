@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "source": "moneydj",
   "records": [
     {
@@ -9,6 +9,58 @@
       "reserve_dividend": 0.0,
       "cash_dividend": 0.138,
       "pay_date": "2027-01-28",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-04",
+      "type": "息"
+    },
+    {
+      "code": "00939",
+      "name": "統一台灣高息動能",
+      "earnings_dividend": 0.15,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.15,
+      "pay_date": "2027-01-26",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-04",
+      "type": "息"
+    },
+    {
+      "code": "00950B",
+      "name": "凱基A級公司債",
+      "earnings_dividend": 0.065,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.065,
+      "pay_date": "2027-01-28",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-04",
+      "type": "息"
+    },
+    {
+      "code": "00966B",
+      "name": "統一ESG投等債15+",
+      "earnings_dividend": 0.068,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.068,
+      "pay_date": "2027-01-26",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-04",
+      "type": "息"
+    },
+    {
+      "code": "00984D",
+      "name": "主動聯博全球非投",
+      "earnings_dividend": 0.085,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.085,
+      "pay_date": "2027-01-26",
       "earnings_stock": 0.0,
       "reserve_stock": 0.0,
       "stock_dividend": 0.0,
@@ -42,6 +94,19 @@
       "type": "息"
     },
     {
+      "code": "6911",
+      "name": "群運",
+      "earnings_dividend": 0.7,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.7,
+      "pay_date": "2027-01-29",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-05",
+      "type": "息"
+    },
+    {
       "code": "6561",
       "name": "是方",
       "earnings_dividend": 6.8,
@@ -65,6 +130,19 @@
       "reserve_stock": 0.0,
       "stock_dividend": 0.0,
       "ex_date": "2027-01-11",
+      "type": "息"
+    },
+    {
+      "code": "7907",
+      "name": "錸恩帕斯",
+      "earnings_dividend": 4.0,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 4.0,
+      "pay_date": "2027-02-26",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-26",
       "type": "息"
     }
   ]
