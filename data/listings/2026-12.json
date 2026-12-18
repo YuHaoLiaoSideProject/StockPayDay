@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "source": "TWSE",
   "records": [
     {
@@ -5368,6 +5368,11 @@
       "market": "TWSE"
     },
     {
+      "code": "6108",
+      "name": "競國",
+      "market": "TWSE"
+    },
+    {
       "code": "6112",
       "name": "邁達特",
       "market": "TWSE"
@@ -6453,13 +6458,28 @@
       "market": "TWSE"
     },
     {
+      "code": "7843",
+      "name": "英柏得",
+      "market": "TWSE"
+    },
+    {
       "code": "7855",
       "name": "和運租車",
       "market": "TWSE"
     },
     {
+      "code": "7861",
+      "name": "貝爾威勒",
+      "market": "TWSE"
+    },
+    {
       "code": "7867",
       "name": "特力屋",
+      "market": "TWSE"
+    },
+    {
+      "code": "7901",
+      "name": "大大寬頻",
       "market": "TWSE"
     },
     {

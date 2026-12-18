@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "source": "TPEx",
   "records": [
     {
@@ -505,11 +505,6 @@
     {
       "code": "00985D",
       "name": "主動貝萊德優投等",
-      "market": "TPEx"
-    },
-    {
-      "code": "00986B",
-      "name": "FT金融債10+",
       "market": "TPEx"
     },
     {
@@ -2140,6 +2135,11 @@
     {
       "code": "4563",
       "name": "百德",
+      "market": "TPEx"
+    },
+    {
+      "code": "4565",
+      "name": "宏偉",
       "market": "TPEx"
     },
     {
@@ -4408,6 +4408,11 @@
       "market": "TPEx"
     },
     {
+      "code": "7801",
+      "name": "華芸科技",
+      "market": "TPEx"
+    },
+    {
       "code": "7805",
       "name": "威聯通",
       "market": "TPEx"
@@ -4475,6 +4480,11 @@
     {
       "code": "7869",
       "name": "宏于電機",
+      "market": "TPEx"
+    },
+    {
+      "code": "7872",
+      "name": "登豐",
       "market": "TPEx"
     },
     {
@@ -5123,11 +5133,6 @@
       "market": "TPEx"
     },
     {
-      "code": "72638U",
-      "name": "譜瑞群益5C售01",
-      "market": "TPEx"
-    },
-    {
       "code": "72692U",
       "name": "信驊群益61售02",
       "market": "TPEx"
@@ -5265,16 +5270,6 @@
     {
       "code": "72918U",
       "name": "威剛永豐61售03",
-      "market": "TPEx"
-    },
-    {
-      "code": "72928U",
-      "name": "富喬凱基5C售04",
-      "market": "TPEx"
-    },
-    {
-      "code": "72929U",
-      "name": "臺慶科台新5C售02",
       "market": "TPEx"
     },
     {
@@ -5888,11 +5883,6 @@
       "market": "TPEx"
     },
     {
-      "code": "73061U",
-      "name": "環球晶凱基62售06",
-      "market": "TPEx"
-    },
-    {
       "code": "73062U",
       "name": "環球晶群益64售01",
       "market": "TPEx"
@@ -6485,16 +6475,6 @@
     {
       "code": "73184U",
       "name": "蜜望實台新64售03",
-      "market": "TPEx"
-    },
-    {
-      "code": "73185U",
-      "name": "順達凱基64售05",
-      "market": "TPEx"
-    },
-    {
-      "code": "73186U",
-      "name": "環球晶凱基65售02",
       "market": "TPEx"
     },
     {
