@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "source": "moneydj",
   "records": [
     {
@@ -130,6 +130,19 @@
       "reserve_stock": 0.0,
       "stock_dividend": 0.0,
       "ex_date": "2027-01-06",
+      "type": "息"
+    },
+    {
+      "code": "00400A",
+      "name": "主動國泰動能高息",
+      "earnings_dividend": 0.03,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.03,
+      "pay_date": "2027-02-02",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-07",
       "type": "息"
     },
     {

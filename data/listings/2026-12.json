@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "source": "TWSE",
   "records": [
     {
@@ -2753,11 +2753,6 @@
       "market": "TWSE"
     },
     {
-      "code": "2314",
-      "name": "台揚",
-      "market": "TWSE"
-    },
-    {
       "code": "2316",
       "name": "楠梓電",
       "market": "TWSE"
@@ -4704,7 +4699,7 @@
     },
     {
       "code": "3708",
-      "name": "上緯投控",
+      "name": "上緯控股",
       "market": "TWSE"
     },
     {
@@ -5415,6 +5410,11 @@
     {
       "code": "6139",
       "name": "亞翔",
+      "market": "TWSE"
+    },
+    {
+      "code": "6141",
+      "name": "柏承",
       "market": "TWSE"
     },
     {
