@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "source": "TPEx",
   "records": [
     {
@@ -5270,16 +5270,6 @@
     {
       "code": "72918U",
       "name": "威剛永豐61售03",
-      "market": "TPEx"
-    },
-    {
-      "code": "72930U",
-      "name": "威剛群益5C售08",
-      "market": "TPEx"
-    },
-    {
-      "code": "72931U",
-      "name": "群聯群益5C售10",
       "market": "TPEx"
     },
     {
