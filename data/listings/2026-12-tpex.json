@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "source": "TPEx",
   "records": [
     {
@@ -5208,11 +5208,6 @@
       "market": "TPEx"
     },
     {
-      "code": "72868U",
-      "name": "富喬群益5C售01",
-      "market": "TPEx"
-    },
-    {
       "code": "72871U",
       "name": "群聯群益61售02",
       "market": "TPEx"
@@ -5275,11 +5270,6 @@
     {
       "code": "72934U",
       "name": "精材群益66售01",
-      "market": "TPEx"
-    },
-    {
-      "code": "72935U",
-      "name": "世界台新5C售02",
       "market": "TPEx"
     },
     {
