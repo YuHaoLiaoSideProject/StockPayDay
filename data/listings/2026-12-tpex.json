@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "source": "TPEx",
   "records": [
     {
@@ -4093,6 +4093,11 @@
       "market": "TPEx"
     },
     {
+      "code": "6870",
+      "name": "騰雲*",
+      "market": "TPEx"
+    },
+    {
       "code": "6872",
       "name": "浩宇生醫",
       "market": "TPEx"
@@ -6458,11 +6463,6 @@
       "market": "TPEx"
     },
     {
-      "code": "73189U",
-      "name": "環球晶國票65售03",
-      "market": "TPEx"
-    },
-    {
       "code": "73190U",
       "name": "欣銓台新64售03",
       "market": "TPEx"
@@ -6505,11 +6505,6 @@
     {
       "code": "73198U",
       "name": "欣銓台新64售07",
-      "market": "TPEx"
-    },
-    {
-      "code": "73199U",
-      "name": "雙鴻元大64售12",
       "market": "TPEx"
     },
     {
@@ -6570,11 +6565,6 @@
     {
       "code": "73211U",
       "name": "環球晶凱基64售15",
-      "market": "TPEx"
-    },
-    {
-      "code": "73212U",
-      "name": "上詮國票65售02",
       "market": "TPEx"
     },
     {
