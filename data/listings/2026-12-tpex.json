@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "source": "TPEx",
   "records": [
     {
@@ -3743,6 +3743,11 @@
       "market": "TPEx"
     },
     {
+      "code": "6599",
+      "name": "普達系統",
+      "market": "TPEx"
+    },
+    {
       "code": "6603",
       "name": "富強鑫",
       "market": "TPEx"
@@ -4378,6 +4383,11 @@
       "market": "TPEx"
     },
     {
+      "code": "7762",
+      "name": "吉晟生",
+      "market": "TPEx"
+    },
+    {
       "code": "7767",
       "name": "仁大資訊",
       "market": "TPEx"
@@ -4490,6 +4500,11 @@
     {
       "code": "7872",
       "name": "登豐",
+      "market": "TPEx"
+    },
+    {
+      "code": "7881",
+      "name": "科明",
       "market": "TPEx"
     },
     {
