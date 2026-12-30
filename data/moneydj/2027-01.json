@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "source": "moneydj",
   "records": [
     {
@@ -42,11 +42,50 @@
       "type": "息"
     },
     {
+      "code": "00959B",
+      "name": "大華投等美債15Y+",
+      "earnings_dividend": 0.048,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.048,
+      "pay_date": "2027-01-26",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-04",
+      "type": "息"
+    },
+    {
       "code": "00966B",
       "name": "統一ESG投等債15+",
       "earnings_dividend": 0.068,
       "reserve_dividend": 0.0,
       "cash_dividend": 0.068,
+      "pay_date": "2027-01-26",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-04",
+      "type": "息"
+    },
+    {
+      "code": "00983B",
+      "name": "大華優利美公債20",
+      "earnings_dividend": 0.066,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.066,
+      "pay_date": "2027-01-26",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-04",
+      "type": "息"
+    },
+    {
+      "code": "00984B",
+      "name": "大華優利美A債15",
+      "earnings_dividend": 0.083,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.083,
       "pay_date": "2027-01-26",
       "earnings_stock": 0.0,
       "reserve_stock": 0.0,
@@ -195,6 +234,19 @@
       "reserve_stock": 0.0,
       "stock_dividend": 0.0,
       "ex_date": "2027-01-11",
+      "type": "息"
+    },
+    {
+      "code": "6931",
+      "name": "青松健康",
+      "earnings_dividend": 0.12,
+      "reserve_dividend": 0.0,
+      "cash_dividend": 0.12,
+      "pay_date": "2027-02-19",
+      "earnings_stock": 0.0,
+      "reserve_stock": 0.0,
+      "stock_dividend": 0.0,
+      "ex_date": "2027-01-18",
       "type": "息"
     },
     {
