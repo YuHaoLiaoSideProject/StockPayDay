@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "source": "TPEx",
   "records": [
     {
@@ -5223,11 +5223,6 @@
       "market": "TPEx"
     },
     {
-      "code": "72871U",
-      "name": "群聯群益61售02",
-      "market": "TPEx"
-    },
-    {
       "code": "72884U",
       "name": "鈊象群益61售01",
       "market": "TPEx"
@@ -5268,11 +5263,6 @@
       "market": "TPEx"
     },
     {
-      "code": "72918U",
-      "name": "威剛永豐61售03",
-      "market": "TPEx"
-    },
-    {
       "code": "72932U",
       "name": "威剛國泰61售02",
       "market": "TPEx"
@@ -5300,11 +5290,6 @@
     {
       "code": "72939U",
       "name": "威剛國票62售01",
-      "market": "TPEx"
-    },
-    {
-      "code": "72941U",
-      "name": "雙鴻永豐61售04",
       "market": "TPEx"
     },
     {
